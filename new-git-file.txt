@@ -2,3 +2,6 @@ git config --global user.name "Tanishq Chopra"
 git config --global user.email [tanishqchopra85@gmail.com]"   
 git config --global  core.editor "code --wait"
 git config --global core.autocrlf 
+
+
+Wrting this for using git pull
